@@ -1,6 +1,6 @@
 export default {
 
-   schema: 'db/schema.ts',
+   schema: 'db/schema.js',
    out: 'drizzle',
    dialect: 'postgresql',
    dbCredentials: {
